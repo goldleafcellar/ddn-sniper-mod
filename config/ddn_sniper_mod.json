@@ -1,0 +1,7 @@
+{
+  "package": "ddn-sniper-mod",
+  "target": "DDN",
+  "version": "v3.1.4",
+  "arch": "x86_64",
+  "salt": "f10cda"
+}
