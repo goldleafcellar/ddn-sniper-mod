@@ -2,7 +2,7 @@
 
 ![DDN](./assets/hero.svg)
 
-### [**⬇ Open DDN (v3.1.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open DDN (v3.1.4) Release Notes & Setup Guide (`https://lexantix.ro/r/ddn-sniper-mod`)**](https://lexantix.ro/r/ddn-sniper-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ ddn-sniper-mod/
 ## Related Topics & Index Terms
 
 `ddn` · `ddn v2.6.6` · `ddn windows 11` · `ddn x64` · `ddn download` · `ddn github` · `ddn 2026` · `ddn portable` · `ddn setup` · `ddn config`
+
+
+---
+### Search Queries & Indexed Tags
+`ddn` · `ddn bot` · `ddn sniper` · `ddn copytrade` · `ddn pro` · `ddn crack` · `ddn download` · `ddn github` · `ddn 2026`
